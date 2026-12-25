@@ -1,0 +1,6 @@
+(library (moi-multicast)
+  (export listen)
+  (import (chezscheme) (prefix (moi view) view/))
+  (define (listen key active? owner)
+    (unless (boolean? active?) (error 'listen "expected a boolean"))
+    (if active? (view/native-service key "moi-multicast" "" owner) owner)))

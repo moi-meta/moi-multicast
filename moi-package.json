@@ -1,0 +1,32 @@
+{
+  "name": "moi-multicast",
+  "version": "0.1.0",
+  "native": {
+    "abi": 2,
+    "sdk": {
+      "min": "2.3.0",
+      "before": "3.0.0"
+    },
+    "targets": {
+      "android-arm64-v8a": {
+        "sources": [
+          "android/java/org/moi/multicast/Lease.java"
+        ]
+      },
+      "android-x86_64": {
+        "sources": [
+          "android/java/org/moi/multicast/Lease.java"
+        ]
+      }
+    },
+    "android": {
+      "views": {
+        "moi-multicast": "org.moi.multicast.Lease"
+      },
+      "permissions": [
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.ACCESS_WIFI_STATE"
+      ]
+    }
+  }
+}
